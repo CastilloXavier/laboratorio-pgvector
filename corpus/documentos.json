@@ -1,0 +1,86 @@
+[
+  {
+    "id": "doc-01",
+    "titulo": "Quiénes somos",
+    "fuente": "Web pública / Sobre nosotros",
+    "fecha": "2025-02-10",
+    "texto": "bet4bet es una casa de apuestas deportivas online fundada en 2020 en Valencia por un equipo de antiguos analistas deportivos. Opera exclusivamente en España bajo la licencia de juego online nº B4B-2021-117 y cuenta con unos 60 empleados repartidos entre las oficinas de Valencia y Madrid. Su propuesta se basa en cuotas competitivas en fútbol, tenis, baloncesto y pádel, apuestas en directo y una aplicación móvil propia disponible para iOS y Android. Solo pueden registrarse personas mayores de 18 años con residencia en España."
+  },
+  {
+    "id": "doc-02",
+    "titulo": "Catálogo de mercados y origen de las cuotas",
+    "fuente": "Wiki interna / Producto",
+    "fecha": "2025-09-03",
+    "texto": "bet4bet ofrece mercados prepartido y en directo para cuatro deportes. Las cuotas prepartido de todos los deportes las calcula el equipo interno de trading. Las cuotas en directo se contratan a proveedores externos especializados: el fútbol en directo lo suministra LineaCero Data, el baloncesto en directo lo suministra CourtPulse y el tenis en directo lo suministra OddsForge. El pádel solo está disponible en modalidad prepartido. Cada proveedor envía las cuotas actualizadas varias veces por segundo y el equipo de trading puede suspender cualquier mercado manualmente."
+  },
+  {
+    "id": "doc-03",
+    "titulo": "Ficha de proveedores tecnológicos",
+    "fuente": "Wiki interna / Compras y proveedores",
+    "fecha": "2025-06-18",
+    "texto": "LineaCero Data es una empresa de Bilbao que ejecuta sus modelos en la nube pública de un gran proveedor internacional. CourtPulse tiene su sede en Lisboa y procesa los datos en servidores propios en la misma ciudad. OddsForge, con sede comercial en Dublín, no aloja sus sistemas en sus oficinas: todos sus motores de cálculo de cuotas funcionan en el centro de datos Nodo Boreal, que comparte con otros clientes del sector. Los contratos con los tres proveedores se revisan cada año en el mes de enero."
+  },
+  {
+    "id": "doc-04",
+    "titulo": "Infraestructura y centros de datos",
+    "fuente": "Wiki interna / Sistemas",
+    "fecha": "2025-04-27",
+    "texto": "La plataforma de bet4bet depende de dos centros de datos de terceros. Nodo Meridiano, situado en Málaga, aloja la web, la aplicación móvil y la base de datos de clientes; tiene certificación Tier III y copias de seguridad cada hora. Nodo Boreal, situado en Tartu (Estonia), es un centro de datos de alta densidad refrigerado con aire exterior que alberga sistemas de cálculo intensivo de varias empresas del sector del juego. La latencia media entre ambos centros es de 48 milisegundos."
+  },
+  {
+    "id": "doc-05",
+    "titulo": "Normativa de reintegro de importes en operaciones anuladas",
+    "fuente": "Términos y condiciones / Sección 7",
+    "fecha": "2025-01-15",
+    "texto": "Cuando un evento deportivo sea objeto de suspensión, aplazamiento superior a 36 horas o cancelación definitiva, todas las operaciones de pronóstico vinculadas al mismo se declararán nulas a efectos de liquidación. El importe comprometido por el titular de la cuenta se reintegrará íntegramente a su saldo disponible en un plazo máximo de 48 horas desde la resolución de nulidad. En operaciones combinadas, la selección anulada se computará con cuota 1,00, manteniéndose la vigencia del resto de selecciones. Los importes reintegrados que procedan de saldo promocional conservarán dicha naturaleza."
+  },
+  {
+    "id": "doc-06",
+    "titulo": "Bono de bienvenida",
+    "fuente": "Web pública / Promociones",
+    "fecha": "2025-10-01",
+    "texto": "Los nuevos clientes reciben un bono del 100% de su primer depósito, hasta un máximo de 100 €. Para convertir el bono en dinero retirable hay que apostar 6 veces su importe en un plazo de 30 días, en apuestas con cuota mínima de 1,60. Las apuestas realizadas con saldo de bono no admiten cash out. El bono no es compatible con depósitos hechos mediante PayPal y solo se puede obtener una vez por persona, hogar y dispositivo."
+  },
+  {
+    "id": "doc-07",
+    "titulo": "Métodos de pago y retiradas",
+    "fuente": "Web pública / Ayuda / Pagos",
+    "fecha": "2025-08-12",
+    "texto": "Se puede depositar con tarjeta de débito o crédito, Bizum, PayPal y transferencia bancaria; el depósito mínimo es de 10 €. Las retiradas solo están disponibles con la cuenta verificada, el importe mínimo de retirada es de 20 € y se envían al mismo método usado para depositar. El límite estándar de retirada es de 2.000 € al día; las cuentas con límite de retirada ampliado pueden retirar hasta 6.000 € al día. Bizum y PayPal tardan menos de 24 horas; tarjeta y transferencia, entre 1 y 3 días hábiles."
+  },
+  {
+    "id": "doc-08",
+    "titulo": "Club 4: programa de fidelización",
+    "fuente": "Web pública / Club 4",
+    "fecha": "2025-07-22",
+    "texto": "Club 4 es el programa de fidelización de bet4bet y tiene cuatro niveles: Bronce, Plata, Oro y Platino. Se sube de nivel acumulando puntos: 1 punto por cada 10 € apostados en apuestas liquidadas. Desde el nivel Plata se recibe una apuesta gratis de 5 € cada mes. Los niveles Oro y Platino disfrutan además del límite de retirada ampliado y de un gestor personal por chat. El nivel se revisa el primer día de cada trimestre y se baja un nivel si no se han alcanzado los puntos mínimos."
+  },
+  {
+    "id": "doc-09",
+    "titulo": "Cash out",
+    "fuente": "Web pública / Ayuda / Apuestas",
+    "fecha": "2025-05-30",
+    "texto": "El cash out permite cerrar una apuesta antes de que termine el evento y cobrar una cantidad calculada según la cuota del momento. Está disponible en apuestas simples y combinadas de hasta 8 selecciones, tanto prepartido como en directo, en fútbol, tenis y baloncesto. No está disponible en pádel, en apuestas hechas con saldo de bono ni cuando el mercado está suspendido. Desde la aplicación también se puede hacer un cash out parcial, cerrando solo una parte del importe apostado."
+  },
+  {
+    "id": "doc-10",
+    "titulo": "Juego responsable",
+    "fuente": "Web pública / Juego responsable",
+    "fecha": "2025-03-05",
+    "texto": "Cada cliente puede fijar límites de depósito diarios, semanales y mensuales desde su perfil. Bajar un límite tiene efecto inmediato; subirlo solo se aplica pasadas 72 horas. También se puede activar una pausa temporal de 1 a 30 días o la autoexclusión, con un mínimo de 6 meses, durante la cual la cuenta queda bloqueada y no se envían comunicaciones comerciales. bet4bet muestra un aviso con el tiempo de sesión cada 60 minutos de juego continuado."
+  },
+  {
+    "id": "doc-11",
+    "titulo": "Verificación de identidad",
+    "fuente": "Web pública / Ayuda / Mi cuenta",
+    "fecha": "2025-08-12",
+    "texto": "Para verificar la cuenta hay que subir una foto del DNI o NIE por ambas caras y un selfie desde la aplicación. La revisión tarda como máximo 72 horas. Mientras la cuenta no esté verificada se puede depositar hasta un total de 500 € y apostar, pero no retirar. Si los datos del documento no coinciden con los del registro, el equipo de cumplimiento puede pedir un justificante de domicilio."
+  },
+  {
+    "id": "doc-13",
+    "titulo": "Bono de bienvenida 2026",
+    "fuente": "Web pública / Promociones",
+    "fecha": "2026-02-01",
+    "texto": "Desde el 1 de febrero de 2026 los nuevos clientes reciben un bono del 50% de su primer depósito, hasta un máximo de 200 €. Para convertir el bono en dinero retirable hay que apostar 4 veces su importe en un plazo de 60 días, en apuestas con cuota mínima de 1,50. Las apuestas realizadas con saldo de bono admiten cash out parcial. El bono ya es compatible con depósitos hechos mediante PayPal y solo se puede obtener una vez por persona, hogar y dispositivo. Esta versión sustituye a las condiciones del bono de bienvenida publicadas en 2025."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "laboratorio-pgvector",
+  "version": "1.0.0",
+  "description": "RAG con buscador en memoria y pgvector",
+  "scripts": {
+    "db": "docker compose up -d --wait",
+    "indexar": "tsx scripts/indexar.ts",
+    "comparar": "tsx scripts/comparar.ts",
+    "preguntar": "tsx scripts/preguntar.ts",
+    "documento-nuevo": "tsx scripts/documento-nuevo.ts",
+    "versiones": "tsx scripts/versiones.ts",
+    "diagnostico": "tsx scripts/diagnostico.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16"
+  }
+}
